@@ -1,6 +1,6 @@
 {
- "date": "2026-11-28",
- "generated_at": "2026-11-28T11:42:36+08:00",
+ "date": "2026-11-29",
+ "generated_at": "2026-11-29T06:43:50+08:00",
  "airport": "南竿 (LZN/RCFG)",
  "threshold_km": 3.2,
  "prediction_target": "closure_risk_using_low_visibility_weather_proxy",
@@ -9,116 +9,116 @@
  "slots": [
   {
    "time": "07:25",
-   "prob": 0.0159,
-   "forecast_vis_km": 0.4,
-   "probability_source": "numerical_weather_prediction"
+   "prob": 0.0006,
+   "forecast_vis_km": 25.4,
+   "probability_source": "RCFG_06:00_nowcast"
   },
   {
    "time": "08:20",
-   "prob": 0.0133,
-   "forecast_vis_km": 0.4,
-   "probability_source": "numerical_weather_prediction"
+   "prob": 0.002,
+   "forecast_vis_km": 25.4,
+   "probability_source": "RCFG_06:00_nowcast"
   },
   {
    "time": "10:25",
-   "prob": 0.0006,
-   "forecast_vis_km": 1.6,
-   "probability_source": "numerical_weather_prediction"
+   "prob": 0.005,
+   "forecast_vis_km": 25.4,
+   "probability_source": "RCFG_06:00_nowcast"
   },
   {
    "time": "11:15",
-   "prob": 0.0012,
-   "forecast_vis_km": 1.6,
-   "probability_source": "numerical_weather_prediction"
+   "prob": 0.0069,
+   "forecast_vis_km": 25.4,
+   "probability_source": "RCFG_06:00_nowcast"
   },
   {
    "time": "11:25",
-   "prob": 0.0015,
-   "forecast_vis_km": 1.6,
-   "probability_source": "numerical_weather_prediction"
+   "prob": 0.0066,
+   "forecast_vis_km": 25.4,
+   "probability_source": "RCFG_06:00_nowcast"
   },
   {
    "time": "12:25",
-   "prob": 0.0013,
-   "forecast_vis_km": 1.6,
-   "probability_source": "numerical_weather_prediction"
+   "prob": 0.008,
+   "forecast_vis_km": 25.4,
+   "probability_source": "RCFG_06:00_nowcast"
   },
   {
    "time": "13:10",
-   "prob": 0.0009,
-   "forecast_vis_km": 27.7,
-   "probability_source": "numerical_weather_prediction"
+   "prob": 0.0115,
+   "forecast_vis_km": 27.6,
+   "probability_source": "RCFG_06:00_nowcast"
   },
   {
    "time": "13:20",
-   "prob": 0.0009,
-   "forecast_vis_km": 27.7,
-   "probability_source": "numerical_weather_prediction"
+   "prob": 0.0116,
+   "forecast_vis_km": 27.6,
+   "probability_source": "RCFG_06:00_nowcast"
   },
   {
    "time": "15:05",
-   "prob": 0.0016,
-   "forecast_vis_km": 27.7,
-   "probability_source": "numerical_weather_prediction"
+   "prob": 0.0105,
+   "forecast_vis_km": 27.6,
+   "probability_source": "RCFG_06:00_nowcast"
   },
   {
    "time": "16:05",
-   "prob": 0.0005,
-   "forecast_vis_km": 25.5,
-   "probability_source": "numerical_weather_prediction"
+   "prob": 0.0115,
+   "forecast_vis_km": 27.6,
+   "probability_source": "RCFG_06:00_nowcast"
   },
   {
    "time": "17:00",
-   "prob": 0.0005,
-   "forecast_vis_km": 25.5,
-   "probability_source": "numerical_weather_prediction"
+   "prob": 0.0136,
+   "forecast_vis_km": 27.6,
+   "probability_source": "RCFG_06:00_nowcast"
   }
  ],
  "conditions": {
-  "sst": 20.61,
-  "sst_date": "2026-11-26",
+  "sst": 20.82,
+  "sst_date": "2026-11-27",
   "sst_source": "OSTIA",
-  "rh": 85.86,
-  "wind": 3.56,
-  "td_minus_sst": -6.72
+  "rh": 71.14,
+  "wind": 9.07,
+  "td_minus_sst": -7.88
  },
  "beigan": {
   "airport": "北竿 (MFK/RCMT)",
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "method": "tdx_rcmt_logistic_nwp_proxy",
   "calibrated_probability": true,
   "slots": [
    {
     "time": "07:40",
-    "temperature_c": 17.3,
-    "dewpoint_c": 11.7,
-    "visibility_km": 1.26,
-    "dewpoint_spread_c": 5.57,
-    "relative_humidity_pct": 70.0,
-    "wind_speed_ms": 4.65,
-    "cloud_cover_low_pct": 3.0,
-    "probability": 0.4882
+    "temperature_c": 17.9,
+    "dewpoint_c": 11.5,
+    "visibility_km": 25.71,
+    "dewpoint_spread_c": 6.47,
+    "relative_humidity_pct": 66.0,
+    "wind_speed_ms": 10.2,
+    "cloud_cover_low_pct": 14.7,
+    "probability": 0.0
    },
    {
     "time": "14:20",
-    "temperature_c": 19.2,
-    "dewpoint_c": 11.1,
-    "visibility_km": 27.24,
-    "dewpoint_spread_c": 8.07,
+    "temperature_c": 18.1,
+    "dewpoint_c": 10.2,
+    "visibility_km": 27.92,
+    "dewpoint_spread_c": 7.9,
     "relative_humidity_pct": 59.7,
-    "wind_speed_ms": 3.87,
-    "cloud_cover_low_pct": 0.0,
+    "wind_speed_ms": 7.78,
+    "cloud_cover_low_pct": 26.3,
     "probability": 0.0
    },
    {
     "time": "16:15",
-    "temperature_c": 19.3,
-    "dewpoint_c": 13.5,
-    "visibility_km": 25.74,
-    "dewpoint_spread_c": 5.87,
-    "relative_humidity_pct": 68.5,
-    "wind_speed_ms": 3.04,
-    "cloud_cover_low_pct": 0.0,
+    "temperature_c": 18.2,
+    "dewpoint_c": 10.2,
+    "visibility_km": 27.91,
+    "dewpoint_spread_c": 7.93,
+    "relative_humidity_pct": 60.2,
+    "wind_speed_ms": 7.6,
+    "cloud_cover_low_pct": 25.0,
     "probability": 0.0
    }
   ],
