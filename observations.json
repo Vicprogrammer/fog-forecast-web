@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "generated_at": "2026-11-30T00:29:31+08:00",
+ "generated_at": "2026-11-30T06:52:32+08:00",
  "source": "飛航服務總臺航空氣象服務網（RCMT／RCFG）",
  "flight_source": "馬祖航空站即時航班",
  "stations": [
@@ -8,31 +8,31 @@
    "area": "北竿",
    "station_id": "RCMT",
    "station_name": "馬祖北竿機場",
-   "observed_at": "2026-11-29T11:00:00Z",
-   "temperature_c": 17,
-   "relative_humidity_pct": 63,
-   "wind_speed_ms": 7.2,
-   "wind_direction_deg": 40,
+   "observed_at": "2026-11-29T22:00:00Z",
+   "temperature_c": 16,
+   "relative_humidity_pct": 68,
+   "wind_speed_ms": 6.2,
+   "wind_direction_deg": 340,
    "visibility_km": 10.0,
    "ceiling_ft": null,
    "flight_weather_allowed": true,
    "weather": "晴時多雲",
-   "raw_metar": "METAR RCMT 291100Z 04014KT 9999 FEW012 SCT040 17/10 Q1028 NOSIG RMK A3036(K)="
+   "raw_metar": "METAR RCMT 292200Z 34012KT 9999 FEW012 SCT035 16/10 Q1025 NOSIG RMK A3027(N)="
   },
   {
    "area": "南竿",
    "station_id": "RCFG",
    "station_name": "馬祖南竿機場",
-   "observed_at": "2026-11-29T11:00:00Z",
-   "temperature_c": 17,
-   "relative_humidity_pct": 68,
-   "wind_speed_ms": 6.7,
-   "wind_direction_deg": 40,
+   "observed_at": "2026-11-29T22:00:00Z",
+   "temperature_c": 16,
+   "relative_humidity_pct": 77,
+   "wind_speed_ms": 4.1,
+   "wind_direction_deg": 20,
    "visibility_km": 10.0,
    "ceiling_ft": null,
    "flight_weather_allowed": true,
    "weather": "晴時多雲",
-   "raw_metar": "METAR RCFG 291100Z 04013KT 9999 FEW012 SCT035 17/11 Q1028 NOSIG RMK 06015KT/R21 MAX WND 18KT/R03 04011KT/NJL A3036(Y)="
+   "raw_metar": "METAR RCFG 292200Z 02008KT 340V060 9999 FEW012 SCT035 16/12 Q1025 NOSIG RMK 35009KT/R21 MAX WND 13KT/R03 01004KT/NJL A3027(B)="
   }
  ],
  "flights": [
