@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "generated_at": "2026-12-06T05:28:38+08:00",
+ "generated_at": "2026-12-06T10:43:18+08:00",
  "source": "飛航服務總臺航空氣象服務網（RCMT／RCFG）",
  "flight_source": "馬祖航空站即時航班",
  "stations": [
@@ -8,31 +8,31 @@
    "area": "北竿",
    "station_id": "RCMT",
    "station_name": "馬祖北竿機場",
-   "observed_at": "2026-12-05T21:00:00Z",
-   "temperature_c": 22,
-   "relative_humidity_pct": 88,
-   "wind_speed_ms": 5.7,
-   "wind_direction_deg": 230,
-   "visibility_km": 10.0,
-   "ceiling_ft": 4000,
-   "flight_weather_allowed": true,
-   "weather": "多雲時晴",
-   "raw_metar": "METAR RCMT 052100Z 23011KT 9999 FEW012 SCT020 BKN040 22/20 Q1010 NOSIG RMK A2985(K)="
+   "observed_at": "2026-12-06T02:30:00Z",
+   "temperature_c": 23,
+   "relative_humidity_pct": 89,
+   "wind_speed_ms": 3.1,
+   "wind_direction_deg": 220,
+   "visibility_km": 4.5,
+   "ceiling_ft": 600,
+   "flight_weather_allowed": false,
+   "weather": "靄",
+   "raw_metar": "METAR RCMT 060230Z 22006KT 180V250 4500 BR SCT002 BKN006 BKN015 23/21 Q1012 NOSIG RMK A2991(V)="
   },
   {
    "area": "南竿",
    "station_id": "RCFG",
    "station_name": "馬祖南竿機場",
-   "observed_at": "2026-12-05T21:00:00Z",
-   "temperature_c": 21,
+   "observed_at": "2026-12-06T02:30:00Z",
+   "temperature_c": 22,
    "relative_humidity_pct": 100,
    "wind_speed_ms": 3.1,
-   "wind_direction_deg": 210,
-   "visibility_km": 10.0,
-   "ceiling_ft": 4000,
-   "flight_weather_allowed": true,
-   "weather": "多雲時晴",
-   "raw_metar": "METAR RCFG 052100Z 21006KT 180V240 9999 SCT012 BKN040 21/21 Q1011 NOSIG RMK 21004G14KT/R03 MAX WND 11KT/R21 20013KT/NJL A2986(X)="
+   "wind_direction_deg": 200,
+   "visibility_km": 2.0,
+   "ceiling_ft": 400,
+   "flight_weather_allowed": false,
+   "weather": "小毛雨 靄",
+   "raw_metar": "METAR RCFG 060230Z 20006KT 150V230 2000 -DZ BR SCT002 BKN004 OVC010 22/22 Q1013 NOSIG RMK 17003KT/R03 MAX WND 10KT/R21 18011KT/NJL A2992(J)="
   }
  ],
  "flights": [
@@ -41,8 +41,8 @@
    "time": "08:20",
    "flight_number": "B78781",
    "direction": "arrival",
-   "status": "準時",
-   "status_code": "on_time"
+   "status": "取消",
+   "status_code": "cancelled"
   },
   {
    "area": "北竿",
@@ -57,15 +57,15 @@
    "time": "07:25",
    "flight_number": "B78751",
    "direction": "arrival",
-   "status": "準時",
-   "status_code": "on_time"
+   "status": "已到",
+   "status_code": "arrived"
   },
   {
    "area": "南竿",
    "time": "10:25",
    "flight_number": "B78755",
    "direction": "arrival",
-   "status": "準時",
+   "status": "關閉",
    "status_code": "on_time"
   },
   {
@@ -73,7 +73,7 @@
    "time": "11:25",
    "flight_number": "AE7901",
    "direction": "arrival",
-   "status": "準時",
+   "status": "關閉",
    "status_code": "on_time"
   },
   {
