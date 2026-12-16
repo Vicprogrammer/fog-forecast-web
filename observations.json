@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "generated_at": "2026-12-16T10:37:50+08:00",
+ "generated_at": "2026-12-16T22:13:39+08:00",
  "source": "飛航服務總臺航空氣象服務網（RCMT／RCFG）",
  "flight_source": "馬祖航空站即時航班",
  "stations": [
@@ -8,31 +8,31 @@
    "area": "北竿",
    "station_id": "RCMT",
    "station_name": "馬祖北竿機場",
-   "observed_at": "2026-12-16T02:00:00Z",
-   "temperature_c": 13,
+   "observed_at": "2026-12-16T11:00:00Z",
+   "temperature_c": 14,
    "relative_humidity_pct": 82,
-   "wind_speed_ms": 9.3,
-   "wind_direction_deg": 20,
-   "visibility_km": 7.0,
-   "ceiling_ft": 1100,
+   "wind_speed_ms": 8.2,
+   "wind_direction_deg": 30,
+   "visibility_km": 10.0,
+   "ceiling_ft": 1300,
    "flight_weather_allowed": true,
    "weather": "多雲時晴",
-   "raw_metar": "METAR RCMT 160200Z 02018KT 7000 SCT007 BKN011 BKN020 13/10 Q1024 NOSIG RMK A3026(E)="
+   "raw_metar": "METAR RCMT 161100Z 03016KT 9999 SCT008 BKN013 BKN100 14/11 Q1023 NOSIG RMK A3021(N)="
   },
   {
    "area": "南竿",
    "station_id": "RCFG",
    "station_name": "馬祖南竿機場",
-   "observed_at": "2026-12-16T02:00:00Z",
-   "temperature_c": 13,
+   "observed_at": "2026-12-16T11:00:00Z",
+   "temperature_c": 14,
    "relative_humidity_pct": 88,
-   "wind_speed_ms": 7.2,
-   "wind_direction_deg": 20,
-   "visibility_km": 7.0,
-   "ceiling_ft": 1000,
+   "wind_speed_ms": 6.2,
+   "wind_direction_deg": 30,
+   "visibility_km": 10.0,
+   "ceiling_ft": 1200,
    "flight_weather_allowed": true,
    "weather": "多雲時晴",
-   "raw_metar": "METAR RCFG 160200Z 02014KT 7000 SCT006 BKN010 BKN015 13/11 Q1024 NOSIG RMK 04013G24KT/R21 MAX WND 21KT/R03 01014G24KT/NJL A3026(B)="
+   "raw_metar": "METAR RCFG 161100Z 03012KT 9999 SCT008 BKN012 BKN020 14/12 Q1022 NOSIG RMK 05012KT/R21 MAX WND 18KT/R03 02015KT/NJL A3020(L)="
   }
  ],
  "flights": [
@@ -42,15 +42,35 @@
    "flight_number": "B78781",
    "direction": "arrival",
    "status": "已到",
-   "status_code": "arrived"
+   "status_code": "arrived",
+   "reported_reason": null
+  },
+  {
+   "area": "北竿",
+   "time": "08:55",
+   "flight_number": "B78782",
+   "direction": "departure",
+   "status": "改時",
+   "status_code": "rescheduled",
+   "reported_reason": null
   },
   {
    "area": "北竿",
    "time": "16:15",
    "flight_number": "B78789",
    "direction": "arrival",
-   "status": "改時",
-   "status_code": "on_time"
+   "status": "延誤",
+   "status_code": "delayed",
+   "reported_reason": null
+  },
+  {
+   "area": "北竿",
+   "time": "16:45",
+   "flight_number": "B78790",
+   "direction": "departure",
+   "status": "延誤",
+   "status_code": "delayed",
+   "reported_reason": null
   },
   {
    "area": "南竿",
@@ -58,7 +78,8 @@
    "flight_number": "B79391",
    "direction": "arrival",
    "status": "已到",
-   "status_code": "arrived"
+   "status_code": "arrived",
+   "reported_reason": null
   },
   {
    "area": "南竿",
@@ -66,23 +87,26 @@
    "flight_number": "B78751",
    "direction": "arrival",
    "status": "已到",
-   "status_code": "arrived"
+   "status_code": "arrived",
+   "reported_reason": null
   },
   {
    "area": "南竿",
    "time": "11:05",
    "flight_number": "B78755",
    "direction": "arrival",
-   "status": "改時",
-   "status_code": "on_time"
+   "status": "已到",
+   "status_code": "arrived",
+   "reported_reason": null
   },
   {
    "area": "南竿",
    "time": "11:25",
    "flight_number": "AE7901",
    "direction": "arrival",
-   "status": "準時",
-   "status_code": "on_time"
+   "status": "已到",
+   "status_code": "arrived",
+   "reported_reason": null
   },
   {
    "area": "南竿",
@@ -90,23 +114,95 @@
    "flight_number": "B78731",
    "direction": "arrival",
    "status": "改時",
-   "status_code": "on_time"
+   "status_code": "rescheduled",
+   "reported_reason": null
   },
   {
    "area": "南竿",
    "time": "13:50",
    "flight_number": "B78759",
    "direction": "arrival",
-   "status": "改時",
-   "status_code": "on_time"
+   "status": "已到",
+   "status_code": "arrived",
+   "reported_reason": null
   },
   {
    "area": "南竿",
    "time": "17:00",
    "flight_number": "B78775",
    "direction": "arrival",
-   "status": "準時",
-   "status_code": "on_time"
+   "status": "已到",
+   "status_code": "arrived",
+   "reported_reason": null
   }
- ]
+ ],
+ "beigan": {
+  "airport": "北竿 (MFK/RCMT)",
+  "date": "2026-12-16",
+  "issued_at": "2026-12-16T22:13:39.848789+08:00",
+  "method": "beigan_weather_v1",
+  "calibrated_probability": false,
+  "slots": [],
+  "skipped": [
+   {
+    "time": "08:20",
+    "direction": "arrival",
+    "flight_number": "B78781",
+    "reason": "past"
+   },
+   {
+    "time": "08:55",
+    "direction": "departure",
+    "flight_number": "B78782",
+    "reason": "past"
+   },
+   {
+    "time": "16:15",
+    "direction": "arrival",
+    "flight_number": "B78789",
+    "reason": "past"
+   },
+   {
+    "time": "16:45",
+    "direction": "departure",
+    "flight_number": "B78790",
+    "reason": "past"
+   }
+  ],
+  "schedule": [
+   {
+    "time": "08:20",
+    "flight_number": "B78781",
+    "direction": "arrival",
+    "status": "已到",
+    "status_code": "arrived"
+   },
+   {
+    "time": "08:55",
+    "flight_number": "B78782",
+    "direction": "departure",
+    "status": "改時",
+    "status_code": "rescheduled"
+   },
+   {
+    "time": "16:15",
+    "flight_number": "B78789",
+    "direction": "arrival",
+    "status": "延誤",
+    "status_code": "delayed"
+   },
+   {
+    "time": "16:45",
+    "flight_number": "B78790",
+    "direction": "departure",
+    "status": "延誤",
+    "status_code": "delayed"
+   }
+  ],
+  "directions_received": [
+   "arrival",
+   "departure"
+  ],
+  "disclaimer": "天候影響航班的實驗指數，尚未驗證取消或延誤機率。請以航空公司及機場公告為準。"
+ }
 }
