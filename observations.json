@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "generated_at": "2026-12-19T14:56:35+08:00",
+ "generated_at": "2026-12-19T21:09:38+08:00",
  "source": "飛航服務總臺航空氣象服務網（RCMT／RCFG）",
  "flight_source": "馬祖航空站即時航班",
  "stations": [
@@ -8,31 +8,31 @@
    "area": "北竿",
    "station_id": "RCMT",
    "station_name": "馬祖北竿機場",
-   "observed_at": "2026-12-19T06:00:00Z",
-   "temperature_c": 15,
-   "relative_humidity_pct": 77,
-   "wind_speed_ms": 11.3,
-   "wind_direction_deg": 40,
-   "visibility_km": 10.0,
-   "ceiling_ft": 1200,
+   "observed_at": "2026-12-19T11:00:00Z",
+   "temperature_c": 13,
+   "relative_humidity_pct": 88,
+   "wind_speed_ms": 12.3,
+   "wind_direction_deg": 20,
+   "visibility_km": 6.0,
+   "ceiling_ft": 1100,
    "flight_weather_allowed": true,
-   "weather": "多雲時晴",
-   "raw_metar": "METAR RCMT 190600Z 04022KT 9999 SCT007 BKN012 BKN020 15/11 Q1019 NOSIG RMK A3011(Y)="
+   "weather": "小雨",
+   "raw_metar": "METAR RCMT 191100Z 02024KT 6000 -RA SCT008 BKN011 BKN020 13/11 Q1023 NOSIG RMK A3022 RA AMT 1.4MM(E)="
   },
   {
    "area": "南竿",
    "station_id": "RCFG",
    "station_name": "馬祖南竿機場",
-   "observed_at": "2026-12-19T06:00:00Z",
-   "temperature_c": 14,
-   "relative_humidity_pct": 88,
-   "wind_speed_ms": 10.8,
-   "wind_direction_deg": 40,
-   "visibility_km": 10.0,
-   "ceiling_ft": 1200,
+   "observed_at": "2026-12-19T11:00:00Z",
+   "temperature_c": 13,
+   "relative_humidity_pct": 94,
+   "wind_speed_ms": 8.7,
+   "wind_direction_deg": 30,
+   "visibility_km": 4.2,
+   "ceiling_ft": 900,
    "flight_weather_allowed": true,
-   "weather": "多雲時晴",
-   "raw_metar": "METAR RCFG 190600Z 04021KT 9999 SCT008 BKN012 BKN020 14/12 Q1019 NOSIG RMK 06025G35KT/R21 MAX WND 29KT/R03 04018G36KT/NJL A3011(U)="
+   "weather": "小雨 靄",
+   "raw_metar": "METAR RCFG 191100Z 03017G28KT 4200 -RA BR SCT005 BKN009 OVC018 13/12 Q1022 NOSIG RMK 05016G31KT/R21 02019G31KT/NJL A3020 RA AMT 1.0MM(B)="
   }
  ],
  "flights": [
@@ -59,8 +59,8 @@
    "time": "16:15",
    "flight_number": "B78789",
    "direction": "arrival",
-   "status": "準時",
-   "status_code": "on_time",
+   "status": "已到",
+   "status_code": "arrived",
    "reported_reason": null
   },
   {
@@ -122,49 +122,18 @@
    "time": "17:00",
    "flight_number": "B78775",
    "direction": "arrival",
-   "status": "準時",
-   "status_code": "on_time",
+   "status": "已到",
+   "status_code": "arrived",
    "reported_reason": null
   }
  ],
  "beigan": {
   "airport": "北竿 (MFK/RCMT)",
   "date": "2026-12-19",
-  "issued_at": "2026-12-19T14:56:35.807015+08:00",
+  "issued_at": "2026-12-19T21:09:38.585148+08:00",
   "method": "beigan_weather_v1",
   "calibrated_probability": false,
-  "slots": [
-   {
-    "time": "16:15",
-    "direction": "arrival",
-    "flight_number": "B78789",
-    "temperature_c": 14.5,
-    "dewpoint_c": 10.9,
-    "visibility_km": 5.81,
-    "dewpoint_spread_c": 3.55,
-    "relative_humidity_pct": 79.5,
-    "wind_speed_ms": 13.2,
-    "cloud_cover_low_pct": 100.0,
-    "lead_seconds": 4704.192985,
-    "forecast_only_score": 0.2908,
-    "risk_score": 0.3093
-   },
-   {
-    "time": "16:45",
-    "direction": "departure",
-    "flight_number": "B78790",
-    "temperature_c": 14.4,
-    "dewpoint_c": 10.8,
-    "visibility_km": 4.59,
-    "dewpoint_spread_c": 3.65,
-    "relative_humidity_pct": 78.5,
-    "wind_speed_ms": 13.13,
-    "cloud_cover_low_pct": 100.0,
-    "lead_seconds": 6504.192985,
-    "forecast_only_score": 0.3692,
-    "risk_score": 0.3729
-   }
-  ],
+  "slots": [],
   "skipped": [
    {
     "time": "08:20",
@@ -176,6 +145,18 @@
     "time": "08:55",
     "direction": "departure",
     "flight_number": "B78782",
+    "reason": "past"
+   },
+   {
+    "time": "16:15",
+    "direction": "arrival",
+    "flight_number": "B78789",
+    "reason": "past"
+   },
+   {
+    "time": "16:45",
+    "direction": "departure",
+    "flight_number": "B78790",
     "reason": "past"
    }
   ],
@@ -198,8 +179,8 @@
     "time": "16:15",
     "flight_number": "B78789",
     "direction": "arrival",
-    "status": "準時",
-    "status_code": "on_time"
+    "status": "已到",
+    "status_code": "arrived"
    },
    {
     "time": "16:45",
