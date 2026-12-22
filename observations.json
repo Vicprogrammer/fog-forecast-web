@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "generated_at": "2026-12-23T00:40:41+08:00",
+ "generated_at": "2026-12-23T05:54:25+08:00",
  "source": "飛航服務總臺航空氣象服務網（RCMT／RCFG）",
  "flight_source": "馬祖航空站即時航班",
  "stations": [
@@ -8,31 +8,31 @@
    "area": "北竿",
    "station_id": "RCMT",
    "station_name": "馬祖北竿機場",
-   "observed_at": "2026-12-22T11:00:00Z",
-   "temperature_c": 15,
+   "observed_at": "2026-12-22T21:00:00Z",
+   "temperature_c": 16,
    "relative_humidity_pct": 72,
-   "wind_speed_ms": 6.7,
-   "wind_direction_deg": 30,
+   "wind_speed_ms": 4.6,
+   "wind_direction_deg": 10,
    "visibility_km": 10.0,
-   "ceiling_ft": 5000,
+   "ceiling_ft": 1600,
    "flight_weather_allowed": true,
    "weather": "多雲時晴",
-   "raw_metar": "METAR RCMT 221100Z 03013KT 9999 FEW015 BKN050 15/10 Q1024 NOSIG RMK A3026(C)="
+   "raw_metar": "METAR RCMT 222100Z 01009KT 9999 FEW010 BKN016 BKN030 16/11 Q1023 NOSIG RMK A3021(E)="
   },
   {
    "area": "南竿",
    "station_id": "RCFG",
    "station_name": "馬祖南竿機場",
-   "observed_at": "2026-12-22T11:00:00Z",
-   "temperature_c": 14,
+   "observed_at": "2026-12-22T21:00:00Z",
+   "temperature_c": 15,
    "relative_humidity_pct": 82,
-   "wind_speed_ms": 6.2,
-   "wind_direction_deg": 30,
+   "wind_speed_ms": 5.7,
+   "wind_direction_deg": 360,
    "visibility_km": 10.0,
-   "ceiling_ft": 10000,
+   "ceiling_ft": 3500,
    "flight_weather_allowed": true,
    "weather": "多雲時晴",
-   "raw_metar": "METAR RCFG 221100Z 03012KT 9999 FEW012 SCT030 BKN100 14/11 Q1024 NOSIG RMK 06014KT/R21 MAX WND 18KT/R03 03013KT/NJL A3025(H)="
+   "raw_metar": "METAR RCFG 222100Z 36011KT 330V030 9999 FEW011 SCT016 BKN035 15/12 Q1023 NOSIG RMK 36009KT/R21 MAX WND 17KT/R03 35011KT/NJL A3021(J)="
   }
  ],
  "flights": [
@@ -139,7 +139,7 @@
  "beigan": {
   "airport": "北竿 (MFK/RCMT)",
   "date": "2026-12-23",
-  "issued_at": "2026-12-23T00:40:41.319527+08:00",
+  "issued_at": "2026-12-23T05:54:25.651592+08:00",
   "method": "beigan_weather_v1",
   "calibrated_probability": false,
   "slots": [
@@ -154,9 +154,9 @@
     "relative_humidity_pct": 81.3,
     "wind_speed_ms": 7.02,
     "cloud_cover_low_pct": 0.3,
-    "lead_seconds": 27558.680473,
+    "lead_seconds": 8734.348408,
     "forecast_only_score": 0.0102,
-    "risk_score": 0.0102
+    "risk_score": 0.0211
    },
    {
     "time": "08:55",
@@ -169,7 +169,7 @@
     "relative_humidity_pct": 80.2,
     "wind_speed_ms": 7.19,
     "cloud_cover_low_pct": 0.9,
-    "lead_seconds": 29658.680473,
+    "lead_seconds": 10834.348408,
     "forecast_only_score": 0.0029,
     "risk_score": 0.0029
    },
@@ -184,7 +184,7 @@
     "relative_humidity_pct": 89.0,
     "wind_speed_ms": 7.68,
     "cloud_cover_low_pct": 0.0,
-    "lead_seconds": 56058.680473,
+    "lead_seconds": 37234.348408,
     "forecast_only_score": 0.1592,
     "risk_score": 0.1592
    },
@@ -199,7 +199,7 @@
     "relative_humidity_pct": 89.0,
     "wind_speed_ms": 7.55,
     "cloud_cover_low_pct": 0.0,
-    "lead_seconds": 57858.680473,
+    "lead_seconds": 39034.348408,
     "forecast_only_score": 0.1592,
     "risk_score": 0.1592
    }
