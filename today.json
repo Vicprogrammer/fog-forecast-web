@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "generated_at": "2026-12-23T08:39:22+08:00",
+ "generated_at": "2026-12-23T09:55:47+08:00",
  "airport": "南竿 (LZN/RCFG)",
  "threshold_km": 3.2,
  "prediction_target": "closure_risk_using_low_visibility_weather_proxy",
@@ -9,67 +9,67 @@
  "slots": [
   {
    "time": "07:25",
-   "prob": 0.0059,
-   "forecast_vis_km": 19.7,
+   "prob": 0.0056,
+   "forecast_vis_km": 19.6,
    "probability_source": "numerical_weather_prediction"
   },
   {
    "time": "08:20",
-   "prob": 0.0051,
-   "forecast_vis_km": 19.7,
+   "prob": 0.005,
+   "forecast_vis_km": 19.6,
    "probability_source": "numerical_weather_prediction"
   },
   {
    "time": "10:25",
-   "prob": 0.0045,
+   "prob": 0.0042,
    "forecast_vis_km": 22.1,
    "probability_source": "numerical_weather_prediction"
   },
   {
    "time": "11:15",
-   "prob": 0.0059,
+   "prob": 0.0055,
    "forecast_vis_km": 22.1,
    "probability_source": "numerical_weather_prediction"
   },
   {
    "time": "11:25",
-   "prob": 0.0065,
+   "prob": 0.0062,
    "forecast_vis_km": 22.1,
    "probability_source": "numerical_weather_prediction"
   },
   {
    "time": "12:25",
-   "prob": 0.0053,
+   "prob": 0.005,
    "forecast_vis_km": 22.1,
    "probability_source": "numerical_weather_prediction"
   },
   {
    "time": "13:10",
-   "prob": 0.0096,
-   "forecast_vis_km": 22.1,
+   "prob": 0.0104,
+   "forecast_vis_km": 22.0,
    "probability_source": "numerical_weather_prediction"
   },
   {
    "time": "13:20",
-   "prob": 0.0102,
-   "forecast_vis_km": 22.1,
+   "prob": 0.0112,
+   "forecast_vis_km": 22.0,
    "probability_source": "numerical_weather_prediction"
   },
   {
    "time": "15:05",
-   "prob": 0.0128,
-   "forecast_vis_km": 22.1,
+   "prob": 0.0138,
+   "forecast_vis_km": 22.0,
    "probability_source": "numerical_weather_prediction"
   },
   {
    "time": "16:05",
-   "prob": 0.0107,
+   "prob": 0.0126,
    "forecast_vis_km": 17.5,
    "probability_source": "numerical_weather_prediction"
   },
   {
    "time": "17:00",
-   "prob": 0.0114,
+   "prob": 0.0135,
    "forecast_vis_km": 17.5,
    "probability_source": "numerical_weather_prediction"
   }
@@ -78,14 +78,14 @@
   "sst": 17.38,
   "sst_date": "2026-12-21",
   "sst_source": "OSTIA",
-  "rh": 81.29,
-  "wind": 5.96,
-  "td_minus_sst": -5.69
+  "rh": 80.86,
+  "wind": 5.98,
+  "td_minus_sst": -5.57
  },
  "beigan": {
   "airport": "北竿 (MFK/RCMT)",
   "date": "2026-12-23",
-  "issued_at": "2026-12-23T08:39:22.216029+08:00",
+  "issued_at": "2026-12-23T09:55:47.444428+08:00",
   "method": "beigan_weather_v1",
   "calibrated_probability": false,
   "slots": [
@@ -94,30 +94,30 @@
     "direction": "arrival",
     "flight_number": "B78789",
     "temperature_c": 16.2,
-    "dewpoint_c": 14.3,
-    "visibility_km": 17.66,
-    "dewpoint_spread_c": 1.95,
-    "relative_humidity_pct": 88.2,
-    "wind_speed_ms": 7.05,
-    "cloud_cover_low_pct": 1.0,
-    "lead_seconds": 27337.783971,
-    "forecast_only_score": 0.1505,
-    "risk_score": 0.1505
+    "dewpoint_c": 14.4,
+    "visibility_km": 17.51,
+    "dewpoint_spread_c": 1.82,
+    "relative_humidity_pct": 89.2,
+    "wind_speed_ms": 7.12,
+    "cloud_cover_low_pct": 0.0,
+    "lead_seconds": 22752.555572,
+    "forecast_only_score": 0.1673,
+    "risk_score": 0.1673
    },
    {
     "time": "17:05",
     "direction": "departure",
     "flight_number": "B78790",
-    "temperature_c": 16.3,
+    "temperature_c": 16.1,
     "dewpoint_c": 14.5,
-    "visibility_km": 17.66,
-    "dewpoint_spread_c": 1.79,
-    "relative_humidity_pct": 89.1,
-    "wind_speed_ms": 6.97,
-    "cloud_cover_low_pct": 0.9,
-    "lead_seconds": 30337.783971,
-    "forecast_only_score": 0.1704,
-    "risk_score": 0.1704
+    "visibility_km": 17.55,
+    "dewpoint_spread_c": 1.6,
+    "relative_humidity_pct": 90.0,
+    "wind_speed_ms": 7.07,
+    "cloud_cover_low_pct": 0.0,
+    "lead_seconds": 25752.555572,
+    "forecast_only_score": 0.1917,
+    "risk_score": 0.1917
    }
   ],
   "skipped": [
