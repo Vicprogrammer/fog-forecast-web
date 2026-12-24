@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "generated_at": "2026-12-24T08:39:38+08:00",
+ "generated_at": "2026-12-24T10:08:54+08:00",
  "airport": "南竿 (LZN/RCFG)",
  "threshold_km": 3.2,
  "prediction_target": "closure_risk_using_low_visibility_weather_proxy",
@@ -9,68 +9,68 @@
  "slots": [
   {
    "time": "07:25",
-   "prob": 0.1155,
-   "forecast_vis_km": 8.9,
+   "prob": 0.1292,
+   "forecast_vis_km": 9.5,
    "probability_source": "numerical_weather_prediction"
   },
   {
    "time": "08:20",
-   "prob": 0.0805,
-   "forecast_vis_km": 8.9,
+   "prob": 0.092,
+   "forecast_vis_km": 9.5,
    "probability_source": "numerical_weather_prediction"
   },
   {
    "time": "10:25",
-   "prob": 0.0571,
-   "forecast_vis_km": 8.7,
+   "prob": 0.0657,
+   "forecast_vis_km": 6.1,
    "probability_source": "numerical_weather_prediction"
   },
   {
    "time": "11:15",
-   "prob": 0.0603,
-   "forecast_vis_km": 8.7,
+   "prob": 0.0692,
+   "forecast_vis_km": 6.1,
    "probability_source": "numerical_weather_prediction"
   },
   {
    "time": "11:25",
-   "prob": 0.0633,
-   "forecast_vis_km": 8.7,
+   "prob": 0.0727,
+   "forecast_vis_km": 6.1,
    "probability_source": "numerical_weather_prediction"
   },
   {
    "time": "12:25",
-   "prob": 0.0447,
-   "forecast_vis_km": 8.7,
+   "prob": 0.051,
+   "forecast_vis_km": 6.1,
    "probability_source": "numerical_weather_prediction"
   },
   {
    "time": "13:10",
-   "prob": 0.0569,
-   "forecast_vis_km": 17.7,
+   "prob": 0.0642,
+   "forecast_vis_km": 18.4,
    "probability_source": "numerical_weather_prediction"
   },
   {
    "time": "13:20",
-   "prob": 0.0719,
-   "forecast_vis_km": 17.7,
+   "prob": 0.0811,
+   "forecast_vis_km": 18.4,
    "probability_source": "numerical_weather_prediction"
   },
   {
    "time": "15:05",
-   "prob": 0.0459,
-   "forecast_vis_km": 17.7,
+   "prob": 0.0524,
+   "forecast_vis_km": 18.4,
    "probability_source": "numerical_weather_prediction"
   },
   {
    "time": "16:05",
-   "prob": 0.0435,
-   "forecast_vis_km": 19.8,
+   "prob": 0.0455,
+   "forecast_vis_km": 19.6,
    "probability_source": "numerical_weather_prediction"
   },
   {
    "time": "17:00",
-   "prob": 0.0516,
-   "forecast_vis_km": 19.8,
+   "prob": 0.053,
+   "forecast_vis_km": 19.6,
    "probability_source": "numerical_weather_prediction"
   }
  ],
@@ -78,14 +78,14 @@
   "sst": 17.48,
   "sst_date": "2026-12-22",
   "sst_source": "OSTIA",
-  "rh": 89.14,
-  "wind": 10.28,
-  "td_minus_sst": -4.31
+  "rh": 89.71,
+  "wind": 9.91,
+  "td_minus_sst": -4.17
  },
  "beigan": {
   "airport": "北竿 (MFK/RCMT)",
   "date": "2026-12-24",
-  "issued_at": "2026-12-24T08:39:38.262292+08:00",
+  "issued_at": "2026-12-24T10:08:54.791648+08:00",
   "method": "beigan_weather_v1",
   "calibrated_probability": false,
   "slots": [
@@ -93,31 +93,31 @@
     "time": "16:15",
     "direction": "arrival",
     "flight_number": "B78789",
-    "temperature_c": 14.9,
-    "dewpoint_c": 12.3,
-    "visibility_km": 20.0,
-    "dewpoint_spread_c": 2.57,
-    "relative_humidity_pct": 85.0,
-    "wind_speed_ms": 8.25,
-    "cloud_cover_low_pct": 97.5,
-    "lead_seconds": 27321.737708,
-    "forecast_only_score": 0.2196,
-    "risk_score": 0.2196
+    "temperature_c": 14.8,
+    "dewpoint_c": 12.6,
+    "visibility_km": 17.64,
+    "dewpoint_spread_c": 2.28,
+    "relative_humidity_pct": 86.2,
+    "wind_speed_ms": 8.2,
+    "cloud_cover_low_pct": 100.0,
+    "lead_seconds": 21965.208352,
+    "forecast_only_score": 0.2565,
+    "risk_score": 0.2565
    },
    {
     "time": "17:55",
     "direction": "departure",
     "flight_number": "B78790",
-    "temperature_c": 14.9,
-    "dewpoint_c": 12.9,
-    "visibility_km": 17.82,
-    "dewpoint_spread_c": 2.04,
-    "relative_humidity_pct": 87.8,
-    "wind_speed_ms": 7.56,
-    "cloud_cover_low_pct": 71.7,
-    "lead_seconds": 33321.737708,
-    "forecast_only_score": 0.246,
-    "risk_score": 0.246
+    "temperature_c": 15.1,
+    "dewpoint_c": 12.6,
+    "visibility_km": 19.8,
+    "dewpoint_spread_c": 2.47,
+    "relative_humidity_pct": 85.2,
+    "wind_speed_ms": 8.45,
+    "cloud_cover_low_pct": 100.0,
+    "lead_seconds": 27965.208352,
+    "forecast_only_score": 0.2332,
+    "risk_score": 0.2332
    }
   ],
   "skipped": [
