@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "generated_at": "2026-12-24T05:33:04+08:00",
+ "generated_at": "2026-12-24T09:52:30+08:00",
  "source": "飛航服務總臺航空氣象服務網（RCMT／RCFG）",
  "flight_source": "馬祖航空站即時航班",
  "stations": [
@@ -8,50 +8,50 @@
    "area": "北竿",
    "station_id": "RCMT",
    "station_name": "馬祖北竿機場",
-   "observed_at": "2026-12-23T21:30:00Z",
+   "observed_at": "2026-12-24T01:00:00Z",
    "temperature_c": 15,
-   "relative_humidity_pct": 88,
-   "wind_speed_ms": 8.7,
-   "wind_direction_deg": 30,
-   "visibility_km": 3.0,
-   "ceiling_ft": 500,
-   "flight_weather_allowed": false,
-   "weather": "靄",
-   "raw_metar": "METAR RCMT 232130Z 03017KT 3000 BR BKN005 OVC010 15/13 Q1023 NOSIG RMK A3022(V)="
+   "relative_humidity_pct": 82,
+   "wind_speed_ms": 9.3,
+   "wind_direction_deg": 20,
+   "visibility_km": 6.0,
+   "ceiling_ft": 900,
+   "flight_weather_allowed": true,
+   "weather": "多雲時晴",
+   "raw_metar": "METAR RCMT 240100Z 02018KT 6000 SCT006 BKN009 BKN020 15/12 Q1025 NOSIG RMK A3027(D)="
   },
   {
    "area": "南竿",
    "station_id": "RCFG",
    "station_name": "馬祖南竿機場",
-   "observed_at": "2026-12-23T21:30:00Z",
+   "observed_at": "2026-12-24T01:00:00Z",
    "temperature_c": 14,
-   "relative_humidity_pct": 100,
+   "relative_humidity_pct": 94,
    "wind_speed_ms": 7.7,
-   "wind_direction_deg": 30,
-   "visibility_km": 2.8,
-   "ceiling_ft": 300,
-   "flight_weather_allowed": false,
-   "weather": "靄",
-   "raw_metar": "METAR RCFG 232130Z 03015KT 2800 BR SCT002 BKN003 BKN012 14/14 Q1023 NOSIG RMK 06017G27KT/R21 MAX WND 22KT/R03 03015G25KT/NJL A3022(A)="
+   "wind_direction_deg": 20,
+   "visibility_km": 6.0,
+   "ceiling_ft": 800,
+   "flight_weather_allowed": true,
+   "weather": "多雲時晴",
+   "raw_metar": "METAR RCFG 240100Z 02015KT 6000 SCT005 BKN008 BKN030 14/13 Q1024 NOSIG RMK 05013KT/R21 MAX WND 19KT/R03 02014G24KT/NJL A3026(J)="
   }
  ],
  "flights": [
   {
    "area": "北竿",
-   "time": "08:20",
-   "flight_number": "B78781",
-   "direction": "arrival",
-   "status": "準時",
-   "status_code": "on_time",
+   "time": "08:15",
+   "flight_number": "B78782",
+   "direction": "departure",
+   "status": "取消",
+   "status_code": "cancelled",
    "reported_reason": null
   },
   {
    "area": "北竿",
-   "time": "08:55",
-   "flight_number": "B78782",
-   "direction": "departure",
-   "status": "準時",
-   "status_code": "on_time",
+   "time": "08:20",
+   "flight_number": "B78781",
+   "direction": "arrival",
+   "status": "取消",
+   "status_code": "cancelled",
    "reported_reason": null
   },
   {
@@ -65,7 +65,7 @@
   },
   {
    "area": "北竿",
-   "time": "16:45",
+   "time": "17:55",
    "flight_number": "B78790",
    "direction": "departure",
    "status": "準時",
@@ -77,8 +77,8 @@
    "time": "07:25",
    "flight_number": "B78751",
    "direction": "arrival",
-   "status": "準時",
-   "status_code": "on_time",
+   "status": "取消",
+   "status_code": "cancelled",
    "reported_reason": null
   },
   {
@@ -130,86 +130,69 @@
  "beigan": {
   "airport": "北竿 (MFK/RCMT)",
   "date": "2026-12-24",
-  "issued_at": "2026-12-24T05:33:04.654941+08:00",
+  "issued_at": "2026-12-24T09:52:30.834011+08:00",
   "method": "beigan_weather_v1",
   "calibrated_probability": false,
   "slots": [
    {
-    "time": "08:20",
-    "direction": "arrival",
-    "flight_number": "B78781",
-    "temperature_c": 14.6,
-    "dewpoint_c": 12.6,
-    "visibility_km": 12.86,
-    "dewpoint_spread_c": 2.03,
-    "relative_humidity_pct": 87.7,
-    "wind_speed_ms": 10.07,
-    "cloud_cover_low_pct": 96.3,
-    "lead_seconds": 10015.345059,
-    "forecast_only_score": 0.283,
-    "risk_score": 0.2954
-   },
-   {
-    "time": "08:55",
-    "direction": "departure",
-    "flight_number": "B78782",
-    "temperature_c": 14.6,
-    "dewpoint_c": 12.5,
-    "visibility_km": 17.06,
-    "dewpoint_spread_c": 2.09,
-    "relative_humidity_pct": 87.1,
-    "wind_speed_ms": 10.04,
-    "cloud_cover_low_pct": 89.9,
-    "lead_seconds": 12115.345059,
-    "forecast_only_score": 0.2639,
-    "risk_score": 0.2639
-   },
-   {
     "time": "16:15",
     "direction": "arrival",
     "flight_number": "B78789",
-    "temperature_c": 14.9,
-    "dewpoint_c": 12.3,
-    "visibility_km": 20.0,
-    "dewpoint_spread_c": 2.57,
-    "relative_humidity_pct": 85.0,
-    "wind_speed_ms": 8.25,
-    "cloud_cover_low_pct": 97.5,
-    "lead_seconds": 38515.345059,
-    "forecast_only_score": 0.2196,
-    "risk_score": 0.2196
+    "temperature_c": 14.8,
+    "dewpoint_c": 12.6,
+    "visibility_km": 17.64,
+    "dewpoint_spread_c": 2.28,
+    "relative_humidity_pct": 86.2,
+    "wind_speed_ms": 8.2,
+    "cloud_cover_low_pct": 100.0,
+    "lead_seconds": 22949.165989,
+    "forecast_only_score": 0.2565,
+    "risk_score": 0.2565
    },
    {
-    "time": "16:45",
+    "time": "17:55",
     "direction": "departure",
     "flight_number": "B78790",
-    "temperature_c": 14.9,
-    "dewpoint_c": 12.4,
-    "visibility_km": 20.0,
-    "dewpoint_spread_c": 2.53,
-    "relative_humidity_pct": 85.0,
-    "wind_speed_ms": 8.46,
-    "cloud_cover_low_pct": 92.5,
-    "lead_seconds": 40315.345059,
-    "forecast_only_score": 0.2154,
-    "risk_score": 0.2154
+    "temperature_c": 15.1,
+    "dewpoint_c": 12.6,
+    "visibility_km": 19.8,
+    "dewpoint_spread_c": 2.47,
+    "relative_humidity_pct": 85.2,
+    "wind_speed_ms": 8.45,
+    "cloud_cover_low_pct": 100.0,
+    "lead_seconds": 28949.165989,
+    "forecast_only_score": 0.2332,
+    "risk_score": 0.2332
    }
   ],
-  "skipped": [],
+  "skipped": [
+   {
+    "time": "08:15",
+    "direction": "departure",
+    "flight_number": "B78782",
+    "reason": "past"
+   },
+   {
+    "time": "08:20",
+    "direction": "arrival",
+    "flight_number": "B78781",
+    "reason": "past"
+   }
+  ],
   "schedule": [
+   {
+    "time": "08:15",
+    "flight_number": "B78782",
+    "direction": "departure",
+    "status": "取消",
+    "status_code": "cancelled"
+   },
    {
     "time": "08:20",
     "flight_number": "B78781",
     "direction": "arrival",
-    "status": "準時",
-    "status_code": "on_time"
-   },
-   {
-    "time": "08:55",
-    "flight_number": "B78782",
-    "direction": "departure",
-    "status": "準時",
-    "status_code": "on_time"
+    "status": "取消",
+    "status_code": "cancelled"
    },
    {
     "time": "16:15",
@@ -219,7 +202,7 @@
     "status_code": "on_time"
    },
    {
-    "time": "16:45",
+    "time": "17:55",
     "flight_number": "B78790",
     "direction": "departure",
     "status": "準時",
