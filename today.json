@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "generated_at": "2026-12-25T05:56:27+08:00",
+ "generated_at": "2026-12-25T08:34:25+08:00",
  "airport": "南竿 (LZN/RCFG)",
  "threshold_km": 3.2,
  "prediction_target": "closure_risk_using_low_visibility_weather_proxy",
@@ -9,162 +9,145 @@
  "slots": [
   {
    "time": "07:25",
-   "prob": 0.451,
-   "forecast_vis_km": 2.8,
-   "probability_source": "RCFG_06:00_nowcast"
+   "prob": 0.2188,
+   "forecast_vis_km": 2.2,
+   "probability_source": "numerical_weather_prediction"
   },
   {
    "time": "08:20",
-   "prob": 0.3637,
-   "forecast_vis_km": 2.8,
-   "probability_source": "RCFG_06:00_nowcast"
+   "prob": 0.1875,
+   "forecast_vis_km": 2.2,
+   "probability_source": "numerical_weather_prediction"
   },
   {
    "time": "10:25",
-   "prob": 0.29,
-   "forecast_vis_km": 10.9,
-   "probability_source": "RCFG_06:00_nowcast"
+   "prob": 0.1114,
+   "forecast_vis_km": 9.3,
+   "probability_source": "numerical_weather_prediction"
   },
   {
    "time": "11:15",
-   "prob": 0.2578,
-   "forecast_vis_km": 10.9,
-   "probability_source": "RCFG_06:00_nowcast"
+   "prob": 0.1054,
+   "forecast_vis_km": 9.3,
+   "probability_source": "numerical_weather_prediction"
   },
   {
    "time": "11:25",
-   "prob": 0.2568,
-   "forecast_vis_km": 10.9,
-   "probability_source": "RCFG_06:00_nowcast"
+   "prob": 0.097,
+   "forecast_vis_km": 9.3,
+   "probability_source": "numerical_weather_prediction"
   },
   {
    "time": "12:25",
-   "prob": 0.2274,
-   "forecast_vis_km": 10.9,
-   "probability_source": "RCFG_06:00_nowcast"
+   "prob": 0.074,
+   "forecast_vis_km": 9.3,
+   "probability_source": "numerical_weather_prediction"
   },
   {
    "time": "13:10",
-   "prob": 0.2073,
-   "forecast_vis_km": 22.1,
-   "probability_source": "RCFG_06:00_nowcast"
+   "prob": 0.0499,
+   "forecast_vis_km": 6.1,
+   "probability_source": "numerical_weather_prediction"
   },
   {
    "time": "13:20",
-   "prob": 0.2154,
-   "forecast_vis_km": 22.1,
-   "probability_source": "RCFG_06:00_nowcast"
+   "prob": 0.0601,
+   "forecast_vis_km": 6.1,
+   "probability_source": "numerical_weather_prediction"
   },
   {
    "time": "15:05",
-   "prob": 0.2082,
-   "forecast_vis_km": 22.1,
-   "probability_source": "RCFG_06:00_nowcast"
+   "prob": 0.0332,
+   "forecast_vis_km": 6.1,
+   "probability_source": "numerical_weather_prediction"
   },
   {
    "time": "16:05",
-   "prob": 0.205,
-   "forecast_vis_km": 22.1,
-   "probability_source": "RCFG_06:00_nowcast"
+   "prob": 0.0092,
+   "forecast_vis_km": 20.6,
+   "probability_source": "numerical_weather_prediction"
   },
   {
    "time": "17:00",
-   "prob": 0.2168,
-   "forecast_vis_km": 22.1,
-   "probability_source": "RCFG_06:00_nowcast"
+   "prob": 0.01,
+   "forecast_vis_km": 20.6,
+   "probability_source": "numerical_weather_prediction"
   }
  ],
  "conditions": {
   "sst": 17.26,
   "sst_date": "2026-12-23",
   "sst_source": "OSTIA",
-  "rh": 89.71,
-  "wind": 7.38,
-  "td_minus_sst": -3.79
+  "rh": 90.57,
+  "wind": 7.6,
+  "td_minus_sst": -3.62
  },
  "beigan": {
   "airport": "北竿 (MFK/RCMT)",
   "date": "2026-12-25",
-  "issued_at": "2026-12-25T05:56:27.134759+08:00",
+  "issued_at": "2026-12-25T08:34:25.136749+08:00",
   "method": "beigan_weather_v1",
   "calibrated_probability": false,
   "slots": [
    {
-    "time": "08:15",
-    "direction": "departure",
-    "flight_number": "B78782",
-    "temperature_c": 14.2,
-    "dewpoint_c": 11.8,
-    "visibility_km": 4.09,
-    "dewpoint_spread_c": 2.4,
-    "relative_humidity_pct": 85.8,
-    "wind_speed_ms": 10.56,
-    "cloud_cover_low_pct": 100.0,
-    "lead_seconds": 8312.865241,
-    "forecast_only_score": 0.4949,
-    "risk_score": 0.5125
-   },
-   {
-    "time": "08:20",
-    "direction": "arrival",
-    "flight_number": "B78781",
-    "temperature_c": 14.2,
-    "dewpoint_c": 11.8,
-    "visibility_km": 4.43,
-    "dewpoint_spread_c": 2.4,
-    "relative_humidity_pct": 85.7,
-    "wind_speed_ms": 10.64,
-    "cloud_cover_low_pct": 100.0,
-    "lead_seconds": 8612.865241,
-    "forecast_only_score": 0.4723,
-    "risk_score": 0.4891
-   },
-   {
     "time": "16:15",
     "direction": "arrival",
     "flight_number": "B78789",
-    "temperature_c": 12.9,
-    "dewpoint_c": 9.2,
-    "visibility_km": 11.87,
-    "dewpoint_spread_c": 3.6,
-    "relative_humidity_pct": 78.5,
-    "wind_speed_ms": 12.66,
-    "cloud_cover_low_pct": 31.5,
-    "lead_seconds": 37112.865241,
-    "forecast_only_score": 0.0473,
-    "risk_score": 0.0473
+    "temperature_c": 12.6,
+    "dewpoint_c": 9.0,
+    "visibility_km": 9.96,
+    "dewpoint_spread_c": 3.65,
+    "relative_humidity_pct": 79.0,
+    "wind_speed_ms": 13.59,
+    "cloud_cover_low_pct": 48.8,
+    "lead_seconds": 27634.863251,
+    "forecast_only_score": 0.0732,
+    "risk_score": 0.0732
    },
    {
     "time": "16:45",
     "direction": "departure",
     "flight_number": "B78790",
-    "temperature_c": 12.9,
-    "dewpoint_c": 9.2,
-    "visibility_km": 18.27,
-    "dewpoint_spread_c": 3.8,
-    "relative_humidity_pct": 77.5,
-    "wind_speed_ms": 12.8,
-    "cloud_cover_low_pct": 28.5,
-    "lead_seconds": 38912.865241,
-    "forecast_only_score": 0.0427,
-    "risk_score": 0.0427
+    "temperature_c": 12.7,
+    "dewpoint_c": 8.7,
+    "visibility_km": 18.09,
+    "dewpoint_spread_c": 3.95,
+    "relative_humidity_pct": 77.0,
+    "wind_speed_ms": 13.44,
+    "cloud_cover_low_pct": 42.2,
+    "lead_seconds": 29434.863251,
+    "forecast_only_score": 0.0633,
+    "risk_score": 0.0633
    }
   ],
-  "skipped": [],
+  "skipped": [
+   {
+    "time": "08:15",
+    "direction": "departure",
+    "flight_number": "B78782",
+    "reason": "past"
+   },
+   {
+    "time": "08:20",
+    "direction": "arrival",
+    "flight_number": "B78781",
+    "reason": "past"
+   }
+  ],
   "schedule": [
    {
     "time": "08:15",
     "flight_number": "B78782",
     "direction": "departure",
-    "status": "準時",
-    "status_code": "on_time"
+    "status": "取消",
+    "status_code": "cancelled"
    },
    {
     "time": "08:20",
     "flight_number": "B78781",
     "direction": "arrival",
-    "status": "準時",
-    "status_code": "on_time"
+    "status": "取消",
+    "status_code": "cancelled"
    },
    {
     "time": "16:15",
