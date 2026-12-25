@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "generated_at": "2026-12-25T08:34:25+08:00",
+ "generated_at": "2026-12-25T10:03:01+08:00",
  "airport": "南竿 (LZN/RCFG)",
  "threshold_km": 3.2,
  "prediction_target": "closure_risk_using_low_visibility_weather_proxy",
@@ -85,7 +85,7 @@
  "beigan": {
   "airport": "北竿 (MFK/RCMT)",
   "date": "2026-12-25",
-  "issued_at": "2026-12-25T08:34:25.136749+08:00",
+  "issued_at": "2026-12-25T10:03:01.801660+08:00",
   "method": "beigan_weather_v1",
   "calibrated_probability": false,
   "slots": [
@@ -100,7 +100,7 @@
     "relative_humidity_pct": 79.0,
     "wind_speed_ms": 13.59,
     "cloud_cover_low_pct": 48.8,
-    "lead_seconds": 27634.863251,
+    "lead_seconds": 22318.19834,
     "forecast_only_score": 0.0732,
     "risk_score": 0.0732
    },
@@ -115,7 +115,7 @@
     "relative_humidity_pct": 77.0,
     "wind_speed_ms": 13.44,
     "cloud_cover_low_pct": 42.2,
-    "lead_seconds": 29434.863251,
+    "lead_seconds": 24118.19834,
     "forecast_only_score": 0.0633,
     "risk_score": 0.0633
    }
