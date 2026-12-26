@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "generated_at": "2026-12-26T08:25:19+08:00",
+ "generated_at": "2026-12-26T09:58:58+08:00",
  "airport": "南竿 (LZN/RCFG)",
  "threshold_km": 3.2,
  "prediction_target": "closure_risk_using_low_visibility_weather_proxy",
@@ -85,25 +85,10 @@
  "beigan": {
   "airport": "北竿 (MFK/RCMT)",
   "date": "2026-12-26",
-  "issued_at": "2026-12-26T08:25:19.690251+08:00",
+  "issued_at": "2026-12-26T09:58:58.701287+08:00",
   "method": "beigan_weather_v1",
   "calibrated_probability": false,
   "slots": [
-   {
-    "time": "08:55",
-    "direction": "departure",
-    "flight_number": "B78782",
-    "temperature_c": 8.4,
-    "dewpoint_c": 1.8,
-    "visibility_km": 26.56,
-    "dewpoint_spread_c": 6.61,
-    "relative_humidity_pct": 63.0,
-    "wind_speed_ms": 13.84,
-    "cloud_cover_low_pct": 0.0,
-    "lead_seconds": 1780.309749,
-    "forecast_only_score": 0.0,
-    "risk_score": 0.0
-   },
    {
     "time": "16:15",
     "direction": "arrival",
@@ -115,7 +100,7 @@
     "relative_humidity_pct": 66.8,
     "wind_speed_ms": 10.96,
     "cloud_cover_low_pct": 0.0,
-    "lead_seconds": 28180.309749,
+    "lead_seconds": 22561.298713,
     "forecast_only_score": 0.0,
     "risk_score": 0.0
    },
@@ -130,7 +115,7 @@
     "relative_humidity_pct": 66.2,
     "wind_speed_ms": 11.05,
     "cloud_cover_low_pct": 0.0,
-    "lead_seconds": 29980.309749,
+    "lead_seconds": 24361.298713,
     "forecast_only_score": 0.0,
     "risk_score": 0.0
    }
@@ -140,6 +125,12 @@
     "time": "08:20",
     "direction": "arrival",
     "flight_number": "B78781",
+    "reason": "past"
+   },
+   {
+    "time": "08:55",
+    "direction": "departure",
+    "flight_number": "B78782",
     "reason": "past"
    }
   ],
