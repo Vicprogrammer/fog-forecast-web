@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generated_at": "2026-12-28T06:08:49+08:00",
+ "generated_at": "2026-12-28T10:22:18+08:00",
  "source": "飛航服務總臺航空氣象服務網（RCMT／RCFG）",
  "flight_source": "馬祖航空站即時航班",
  "stations": [
@@ -8,31 +8,31 @@
    "area": "北竿",
    "station_id": "RCMT",
    "station_name": "馬祖北竿機場",
-   "observed_at": "2026-12-27T22:00:00Z",
-   "temperature_c": 8,
+   "observed_at": "2026-12-28T02:00:00Z",
+   "temperature_c": 10,
    "relative_humidity_pct": 66,
-   "wind_speed_ms": 4.1,
-   "wind_direction_deg": 20,
+   "wind_speed_ms": 6.2,
+   "wind_direction_deg": 30,
    "visibility_km": 10.0,
    "ceiling_ft": null,
    "flight_weather_allowed": true,
    "weather": "晴朗",
-   "raw_metar": "METAR RCMT 272200Z 02008KT CAVOK 08/02 Q1026 NOSIG RMK A3032(E)="
+   "raw_metar": "METAR RCMT 280200Z 03012KT 9999 FEW015 10/04 Q1028 NOSIG RMK A3036(I)="
   },
   {
    "area": "南竿",
    "station_id": "RCFG",
    "station_name": "馬祖南竿機場",
-   "observed_at": "2026-12-27T22:00:00Z",
-   "temperature_c": 8,
-   "relative_humidity_pct": 71,
-   "wind_speed_ms": 4.1,
+   "observed_at": "2026-12-28T02:00:00Z",
+   "temperature_c": 9,
+   "relative_humidity_pct": 76,
+   "wind_speed_ms": 6.2,
    "wind_direction_deg": 20,
-   "visibility_km": 10.0,
+   "visibility_km": 9.0,
    "ceiling_ft": null,
    "flight_weather_allowed": true,
    "weather": "晴朗",
-   "raw_metar": "METAR RCFG 272200Z 02008KT 9999 FEW012 08/03 Q1026 NOSIG RMK 03007KT/R21 MAX WND 12KT/R03 01009KT/NJL A3031(H)="
+   "raw_metar": "METAR RCFG 280200Z 02012KT 9000 NSC 09/05 Q1027 NOSIG RMK 01012KT/R21 MAX WND 18KT/R03 36009KT/NJL A3035(L)="
   }
  ],
  "flights": [
@@ -41,8 +41,8 @@
    "time": "08:20",
    "flight_number": "B78781",
    "direction": "arrival",
-   "status": "準時",
-   "status_code": "on_time",
+   "status": "已到",
+   "status_code": "arrived",
    "reported_reason": null
   },
   {
@@ -77,13 +77,13 @@
    "time": "07:25",
    "flight_number": "B78751",
    "direction": "arrival",
-   "status": "準時",
-   "status_code": "on_time",
+   "status": "已到",
+   "status_code": "arrived",
    "reported_reason": null
   },
   {
    "area": "南竿",
-   "time": "10:25",
+   "time": "11:15",
    "flight_number": "B78755",
    "direction": "arrival",
    "status": "準時",
@@ -119,7 +119,7 @@
   },
   {
    "area": "南竿",
-   "time": "13:20",
+   "time": "14:30",
    "flight_number": "B78759",
    "direction": "arrival",
    "status": "準時",
@@ -128,7 +128,7 @@
   },
   {
    "area": "南竿",
-   "time": "17:00",
+   "time": "17:10",
    "flight_number": "B78775",
    "direction": "arrival",
    "status": "準時",
@@ -139,54 +139,24 @@
  "beigan": {
   "airport": "北竿 (MFK/RCMT)",
   "date": "2026-12-28",
-  "issued_at": "2026-12-28T06:08:49.376640+08:00",
+  "issued_at": "2026-12-28T10:22:18.738224+08:00",
   "method": "beigan_weather_v1",
   "calibrated_probability": false,
   "slots": [
    {
-    "time": "08:20",
-    "direction": "arrival",
-    "flight_number": "B78781",
-    "temperature_c": 10.1,
-    "dewpoint_c": 4.9,
-    "visibility_km": 16.75,
-    "dewpoint_spread_c": 5.27,
-    "relative_humidity_pct": 69.3,
-    "wind_speed_ms": 5.62,
-    "cloud_cover_low_pct": 48.0,
-    "lead_seconds": 7870.62336,
-    "forecast_only_score": 0.072,
-    "risk_score": 0.0661
-   },
-   {
-    "time": "08:55",
-    "direction": "departure",
-    "flight_number": "B78782",
-    "temperature_c": 10.4,
-    "dewpoint_c": 4.8,
-    "visibility_km": 3.34,
-    "dewpoint_spread_c": 5.56,
-    "relative_humidity_pct": 68.2,
-    "wind_speed_ms": 5.72,
-    "cloud_cover_low_pct": 60.2,
-    "lead_seconds": 9970.62336,
-    "forecast_only_score": 0.3899,
-    "risk_score": 0.3809
-   },
-   {
     "time": "16:15",
     "direction": "arrival",
     "flight_number": "B78789",
-    "temperature_c": 11.3,
+    "temperature_c": 11.4,
     "dewpoint_c": 7.4,
-    "visibility_km": 2.58,
-    "dewpoint_spread_c": 3.9,
+    "visibility_km": 2.23,
+    "dewpoint_spread_c": 3.97,
     "relative_humidity_pct": 77.0,
-    "wind_speed_ms": 7.6,
+    "wind_speed_ms": 7.41,
     "cloud_cover_low_pct": 2.0,
-    "lead_seconds": 36370.62336,
-    "forecast_only_score": 0.3514,
-    "risk_score": 0.3514
+    "lead_seconds": 21161.261776,
+    "forecast_only_score": 0.3739,
+    "risk_score": 0.3739
    },
    {
     "time": "18:00",
@@ -194,24 +164,37 @@
     "flight_number": "B78790",
     "temperature_c": 11.9,
     "dewpoint_c": 8.0,
-    "visibility_km": 4.4,
+    "visibility_km": 5.98,
     "dewpoint_spread_c": 3.9,
     "relative_humidity_pct": 77.0,
-    "wind_speed_ms": 8.53,
-    "cloud_cover_low_pct": 1.0,
-    "lead_seconds": 42670.62336,
-    "forecast_only_score": 0.2329,
-    "risk_score": 0.2329
+    "wind_speed_ms": 7.87,
+    "cloud_cover_low_pct": 0.0,
+    "lead_seconds": 27461.261776,
+    "forecast_only_score": 0.1299,
+    "risk_score": 0.1299
    }
   ],
-  "skipped": [],
+  "skipped": [
+   {
+    "time": "08:20",
+    "direction": "arrival",
+    "flight_number": "B78781",
+    "reason": "past"
+   },
+   {
+    "time": "08:55",
+    "direction": "departure",
+    "flight_number": "B78782",
+    "reason": "past"
+   }
+  ],
   "schedule": [
    {
     "time": "08:20",
     "flight_number": "B78781",
     "direction": "arrival",
-    "status": "準時",
-    "status_code": "on_time"
+    "status": "已到",
+    "status_code": "arrived"
    },
    {
     "time": "08:55",
