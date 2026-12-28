@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generated_at": "2026-12-28T05:21:46+08:00",
+ "generated_at": "2026-12-28T08:09:20+08:00",
  "airport": "南竿 (LZN/RCFG)",
  "threshold_km": 3.2,
  "prediction_target": "closure_risk_using_low_visibility_weather_proxy",
@@ -9,69 +9,69 @@
  "slots": [
   {
    "time": "07:25",
-   "prob": 0.0006,
+   "prob": 0.0056,
    "forecast_vis_km": 0.8,
-   "probability_source": "RCFG_06:00_nowcast"
+   "probability_source": "numerical_weather_prediction"
   },
   {
    "time": "08:20",
-   "prob": 0.0034,
+   "prob": 0.0022,
    "forecast_vis_km": 0.8,
-   "probability_source": "RCFG_06:00_nowcast"
+   "probability_source": "numerical_weather_prediction"
   },
   {
    "time": "10:25",
-   "prob": 0.006,
+   "prob": 0.0023,
    "forecast_vis_km": 1.5,
-   "probability_source": "RCFG_06:00_nowcast"
+   "probability_source": "numerical_weather_prediction"
   },
   {
    "time": "11:15",
-   "prob": 0.0118,
+   "prob": 0.004,
    "forecast_vis_km": 1.5,
-   "probability_source": "RCFG_06:00_nowcast"
+   "probability_source": "numerical_weather_prediction"
   },
   {
    "time": "11:25",
-   "prob": 0.0105,
+   "prob": 0.0043,
    "forecast_vis_km": 1.5,
-   "probability_source": "RCFG_06:00_nowcast"
+   "probability_source": "numerical_weather_prediction"
   },
   {
    "time": "12:25",
-   "prob": 0.0126,
+   "prob": 0.0041,
    "forecast_vis_km": 1.5,
-   "probability_source": "RCFG_06:00_nowcast"
+   "probability_source": "numerical_weather_prediction"
   },
   {
    "time": "13:10",
-   "prob": 0.0171,
+   "prob": 0.0026,
    "forecast_vis_km": 12.7,
-   "probability_source": "RCFG_06:00_nowcast"
+   "probability_source": "numerical_weather_prediction"
   },
   {
    "time": "13:20",
-   "prob": 0.0181,
+   "prob": 0.0028,
    "forecast_vis_km": 12.7,
-   "probability_source": "RCFG_06:00_nowcast"
+   "probability_source": "numerical_weather_prediction"
   },
   {
    "time": "15:05",
-   "prob": 0.0151,
+   "prob": 0.0026,
    "forecast_vis_km": 12.7,
-   "probability_source": "RCFG_06:00_nowcast"
+   "probability_source": "numerical_weather_prediction"
   },
   {
    "time": "16:05",
-   "prob": 0.0185,
+   "prob": 0.0012,
    "forecast_vis_km": 3.6,
-   "probability_source": "RCFG_06:00_nowcast"
+   "probability_source": "numerical_weather_prediction"
   },
   {
    "time": "17:00",
-   "prob": 0.023,
+   "prob": 0.0014,
    "forecast_vis_km": 3.6,
-   "probability_source": "RCFG_06:00_nowcast"
+   "probability_source": "numerical_weather_prediction"
   }
  ],
  "conditions": {
@@ -85,7 +85,7 @@
  "beigan": {
   "airport": "北竿 (MFK/RCMT)",
   "date": "2026-12-28",
-  "issued_at": "2026-12-28T05:21:46.326681+08:00",
+  "issued_at": "2026-12-28T08:09:20.108422+08:00",
   "method": "beigan_weather_v1",
   "calibrated_probability": false,
   "slots": [
@@ -100,9 +100,9 @@
     "relative_humidity_pct": 69.3,
     "wind_speed_ms": 5.62,
     "cloud_cover_low_pct": 48.0,
-    "lead_seconds": 10693.673319,
+    "lead_seconds": 639.891578,
     "forecast_only_score": 0.072,
-    "risk_score": 0.0718
+    "risk_score": 0.0517
    },
    {
     "time": "08:55",
@@ -115,9 +115,9 @@
     "relative_humidity_pct": 68.2,
     "wind_speed_ms": 5.72,
     "cloud_cover_low_pct": 60.2,
-    "lead_seconds": 12793.673319,
+    "lead_seconds": 2739.891578,
     "forecast_only_score": 0.3899,
-    "risk_score": 0.3899
+    "risk_score": 0.3026
    },
    {
     "time": "16:15",
@@ -130,7 +130,7 @@
     "relative_humidity_pct": 77.0,
     "wind_speed_ms": 7.6,
     "cloud_cover_low_pct": 2.0,
-    "lead_seconds": 39193.673319,
+    "lead_seconds": 29139.891578,
     "forecast_only_score": 0.3514,
     "risk_score": 0.3514
    },
@@ -145,7 +145,7 @@
     "relative_humidity_pct": 77.0,
     "wind_speed_ms": 8.53,
     "cloud_cover_low_pct": 1.0,
-    "lead_seconds": 45493.673319,
+    "lead_seconds": 35439.891578,
     "forecast_only_score": 0.2329,
     "risk_score": 0.2329
    }
