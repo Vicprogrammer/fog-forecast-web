@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generated_at": "2026-12-28T08:09:20+08:00",
+ "generated_at": "2026-12-28T09:54:12+08:00",
  "airport": "南竿 (LZN/RCFG)",
  "threshold_km": 3.2,
  "prediction_target": "closure_risk_using_low_visibility_weather_proxy",
@@ -85,40 +85,10 @@
  "beigan": {
   "airport": "北竿 (MFK/RCMT)",
   "date": "2026-12-28",
-  "issued_at": "2026-12-28T08:09:20.108422+08:00",
+  "issued_at": "2026-12-28T09:54:12.363353+08:00",
   "method": "beigan_weather_v1",
   "calibrated_probability": false,
   "slots": [
-   {
-    "time": "08:20",
-    "direction": "arrival",
-    "flight_number": "B78781",
-    "temperature_c": 10.1,
-    "dewpoint_c": 4.9,
-    "visibility_km": 16.75,
-    "dewpoint_spread_c": 5.27,
-    "relative_humidity_pct": 69.3,
-    "wind_speed_ms": 5.62,
-    "cloud_cover_low_pct": 48.0,
-    "lead_seconds": 639.891578,
-    "forecast_only_score": 0.072,
-    "risk_score": 0.0517
-   },
-   {
-    "time": "08:55",
-    "direction": "departure",
-    "flight_number": "B78782",
-    "temperature_c": 10.4,
-    "dewpoint_c": 4.8,
-    "visibility_km": 3.34,
-    "dewpoint_spread_c": 5.56,
-    "relative_humidity_pct": 68.2,
-    "wind_speed_ms": 5.72,
-    "cloud_cover_low_pct": 60.2,
-    "lead_seconds": 2739.891578,
-    "forecast_only_score": 0.3899,
-    "risk_score": 0.3026
-   },
    {
     "time": "16:15",
     "direction": "arrival",
@@ -130,7 +100,7 @@
     "relative_humidity_pct": 77.0,
     "wind_speed_ms": 7.6,
     "cloud_cover_low_pct": 2.0,
-    "lead_seconds": 29139.891578,
+    "lead_seconds": 22847.636647,
     "forecast_only_score": 0.3514,
     "risk_score": 0.3514
    },
@@ -145,19 +115,32 @@
     "relative_humidity_pct": 77.0,
     "wind_speed_ms": 8.53,
     "cloud_cover_low_pct": 1.0,
-    "lead_seconds": 35439.891578,
+    "lead_seconds": 29147.636647,
     "forecast_only_score": 0.2329,
     "risk_score": 0.2329
    }
   ],
-  "skipped": [],
+  "skipped": [
+   {
+    "time": "08:20",
+    "direction": "arrival",
+    "flight_number": "B78781",
+    "reason": "past"
+   },
+   {
+    "time": "08:55",
+    "direction": "departure",
+    "flight_number": "B78782",
+    "reason": "past"
+   }
+  ],
   "schedule": [
    {
     "time": "08:20",
     "flight_number": "B78781",
     "direction": "arrival",
-    "status": "準時",
-    "status_code": "on_time"
+    "status": "已到",
+    "status_code": "arrived"
    },
    {
     "time": "08:55",
