@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "generated_at": "2026-12-29T08:56:39+08:00",
+ "generated_at": "2026-12-29T11:09:21+08:00",
  "airport": "南竿 (LZN/RCFG)",
  "threshold_km": 3.2,
  "prediction_target": "closure_risk_using_low_visibility_weather_proxy",
@@ -9,68 +9,68 @@
  "slots": [
   {
    "time": "07:25",
-   "prob": 0.0099,
-   "forecast_vis_km": 3.5,
+   "prob": 0.0109,
+   "forecast_vis_km": 4.9,
    "probability_source": "numerical_weather_prediction"
   },
   {
    "time": "08:20",
-   "prob": 0.0065,
-   "forecast_vis_km": 3.5,
+   "prob": 0.0071,
+   "forecast_vis_km": 4.9,
    "probability_source": "numerical_weather_prediction"
   },
   {
    "time": "10:25",
-   "prob": 0.0059,
-   "forecast_vis_km": 5.1,
+   "prob": 0.0074,
+   "forecast_vis_km": 7.2,
    "probability_source": "numerical_weather_prediction"
   },
   {
    "time": "11:15",
-   "prob": 0.0081,
-   "forecast_vis_km": 5.1,
+   "prob": 0.0103,
+   "forecast_vis_km": 7.2,
    "probability_source": "numerical_weather_prediction"
   },
   {
    "time": "11:25",
-   "prob": 0.0086,
-   "forecast_vis_km": 5.1,
+   "prob": 0.0111,
+   "forecast_vis_km": 7.2,
    "probability_source": "numerical_weather_prediction"
   },
   {
    "time": "12:25",
-   "prob": 0.0077,
-   "forecast_vis_km": 5.1,
+   "prob": 0.0097,
+   "forecast_vis_km": 7.2,
    "probability_source": "numerical_weather_prediction"
   },
   {
    "time": "13:10",
-   "prob": 0.0218,
-   "forecast_vis_km": 4.7,
+   "prob": 0.0211,
+   "forecast_vis_km": 5.2,
    "probability_source": "numerical_weather_prediction"
   },
   {
    "time": "13:20",
-   "prob": 0.0246,
-   "forecast_vis_km": 4.7,
+   "prob": 0.0242,
+   "forecast_vis_km": 5.2,
    "probability_source": "numerical_weather_prediction"
   },
   {
    "time": "15:05",
-   "prob": 0.0204,
-   "forecast_vis_km": 4.7,
+   "prob": 0.0202,
+   "forecast_vis_km": 5.2,
    "probability_source": "numerical_weather_prediction"
   },
   {
    "time": "16:05",
-   "prob": 0.0344,
-   "forecast_vis_km": 9.5,
+   "prob": 0.0332,
+   "forecast_vis_km": 11.5,
    "probability_source": "numerical_weather_prediction"
   },
   {
    "time": "17:00",
-   "prob": 0.0358,
-   "forecast_vis_km": 9.5,
+   "prob": 0.0354,
+   "forecast_vis_km": 11.5,
    "probability_source": "numerical_weather_prediction"
   }
  ],
@@ -78,14 +78,14 @@
   "sst": 15.93,
   "sst_date": "2026-12-27",
   "sst_source": "OSTIA",
-  "rh": 78.86,
-  "wind": 7.53,
-  "td_minus_sst": -7.34
+  "rh": 79.43,
+  "wind": 7.1,
+  "td_minus_sst": -7.5
  },
  "beigan": {
   "airport": "北竿 (MFK/RCMT)",
   "date": "2026-12-29",
-  "issued_at": "2026-12-29T08:56:39.776271+08:00",
+  "issued_at": "2026-12-29T11:09:21.678134+08:00",
   "method": "beigan_weather_v1",
   "calibrated_probability": false,
   "slots": [
@@ -93,31 +93,31 @@
     "time": "16:15",
     "direction": "arrival",
     "flight_number": "B78789",
-    "temperature_c": 13.5,
-    "dewpoint_c": 11.4,
-    "visibility_km": 5.71,
-    "dewpoint_spread_c": 2.08,
+    "temperature_c": 13.4,
+    "dewpoint_c": 11.3,
+    "visibility_km": 6.24,
+    "dewpoint_spread_c": 2.18,
     "relative_humidity_pct": 87.0,
-    "wind_speed_ms": 10.38,
+    "wind_speed_ms": 9.61,
     "cloud_cover_low_pct": 100.0,
-    "lead_seconds": 26300.223729,
-    "forecast_only_score": 0.4264,
-    "risk_score": 0.4264
+    "lead_seconds": 18338.321866,
+    "forecast_only_score": 0.384,
+    "risk_score": 0.384
    },
    {
     "time": "16:45",
     "direction": "departure",
     "flight_number": "B78790",
     "temperature_c": 13.6,
-    "dewpoint_c": 11.6,
-    "visibility_km": 7.55,
-    "dewpoint_spread_c": 2.02,
+    "dewpoint_c": 11.4,
+    "visibility_km": 8.52,
+    "dewpoint_spread_c": 2.12,
     "relative_humidity_pct": 87.0,
-    "wind_speed_ms": 10.64,
+    "wind_speed_ms": 9.86,
     "cloud_cover_low_pct": 100.0,
-    "lead_seconds": 28100.223729,
-    "forecast_only_score": 0.3131,
-    "risk_score": 0.3131
+    "lead_seconds": 20138.321866,
+    "forecast_only_score": 0.2758,
+    "risk_score": 0.2758
    }
   ],
   "skipped": [
