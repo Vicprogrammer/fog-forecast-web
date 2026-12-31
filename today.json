@@ -1,6 +1,6 @@
 {
- "date": "2026-12-31",
- "generated_at": "2026-12-31T10:07:45+08:00",
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T06:36:21+08:00",
  "airport": "南竿 (LZN/RCFG)",
  "threshold_km": 3.2,
  "prediction_target": "closure_risk_using_low_visibility_weather_proxy",
@@ -9,138 +9,155 @@
  "slots": [
   {
    "time": "07:25",
-   "prob": 0.4878,
-   "forecast_vis_km": 0.2,
-   "probability_source": "numerical_weather_prediction"
+   "prob": 0.0003,
+   "forecast_vis_km": 24.1,
+   "probability_source": "RCFG_06:00_nowcast"
   },
   {
    "time": "08:20",
-   "prob": 0.4341,
-   "forecast_vis_km": 0.2,
-   "probability_source": "numerical_weather_prediction"
+   "prob": 0.0012,
+   "forecast_vis_km": 24.1,
+   "probability_source": "RCFG_06:00_nowcast"
   },
   {
    "time": "10:25",
-   "prob": 0.4294,
-   "forecast_vis_km": 0.2,
-   "probability_source": "numerical_weather_prediction"
+   "prob": 0.0027,
+   "forecast_vis_km": 26.1,
+   "probability_source": "RCFG_06:00_nowcast"
   },
   {
    "time": "11:15",
-   "prob": 0.4161,
-   "forecast_vis_km": 0.2,
-   "probability_source": "numerical_weather_prediction"
+   "prob": 0.0046,
+   "forecast_vis_km": 26.1,
+   "probability_source": "RCFG_06:00_nowcast"
   },
   {
    "time": "11:25",
-   "prob": 0.4062,
-   "forecast_vis_km": 0.2,
-   "probability_source": "numerical_weather_prediction"
+   "prob": 0.0043,
+   "forecast_vis_km": 26.1,
+   "probability_source": "RCFG_06:00_nowcast"
   },
   {
    "time": "12:25",
-   "prob": 0.3474,
-   "forecast_vis_km": 0.2,
-   "probability_source": "numerical_weather_prediction"
+   "prob": 0.0049,
+   "forecast_vis_km": 26.1,
+   "probability_source": "RCFG_06:00_nowcast"
   },
   {
    "time": "13:10",
-   "prob": 0.2845,
-   "forecast_vis_km": 1.1,
-   "probability_source": "numerical_weather_prediction"
+   "prob": 0.0078,
+   "forecast_vis_km": 26.1,
+   "probability_source": "RCFG_06:00_nowcast"
   },
   {
    "time": "13:20",
-   "prob": 0.3185,
-   "forecast_vis_km": 1.1,
-   "probability_source": "numerical_weather_prediction"
+   "prob": 0.008,
+   "forecast_vis_km": 26.1,
+   "probability_source": "RCFG_06:00_nowcast"
   },
   {
    "time": "15:05",
-   "prob": 0.3251,
-   "forecast_vis_km": 1.1,
-   "probability_source": "numerical_weather_prediction"
+   "prob": 0.0059,
+   "forecast_vis_km": 26.1,
+   "probability_source": "RCFG_06:00_nowcast"
   },
   {
    "time": "16:05",
-   "prob": 0.2212,
-   "forecast_vis_km": 18.4,
-   "probability_source": "numerical_weather_prediction"
+   "prob": 0.0065,
+   "forecast_vis_km": 26.1,
+   "probability_source": "RCFG_06:00_nowcast"
   },
   {
    "time": "17:00",
-   "prob": 0.2604,
-   "forecast_vis_km": 18.4,
-   "probability_source": "numerical_weather_prediction"
+   "prob": 0.0078,
+   "forecast_vis_km": 26.1,
+   "probability_source": "RCFG_06:00_nowcast"
   }
  ],
  "conditions": {
-  "sst": 15.92,
-  "sst_date": "2026-12-29",
+  "sst": 15.87,
+  "sst_date": "2026-12-30",
   "sst_source": "OSTIA",
-  "rh": 96.14,
-  "wind": 1.79,
-  "td_minus_sst": -2.68
+  "rh": 66.0,
+  "wind": 10.55,
+  "td_minus_sst": -9.86
  },
  "beigan": {
   "airport": "北竿 (MFK/RCMT)",
-  "date": "2026-12-31",
-  "issued_at": "2026-12-31T10:07:45.655723+08:00",
+  "date": "2027-01-01",
+  "issued_at": "2027-01-01T06:36:21.829813+08:00",
   "method": "beigan_weather_v1",
   "calibrated_probability": false,
   "slots": [
    {
-    "time": "16:15",
-    "direction": "arrival",
-    "flight_number": "B78789",
-    "temperature_c": 16.0,
-    "dewpoint_c": 13.9,
-    "visibility_km": 6.05,
-    "dewpoint_spread_c": 2.1,
-    "relative_humidity_pct": 87.0,
-    "wind_speed_ms": 1.11,
-    "cloud_cover_low_pct": 4.8,
-    "lead_seconds": 22034.344277,
-    "forecast_only_score": 0.2601,
-    "risk_score": 0.2601
-   },
-   {
-    "time": "16:45",
-    "direction": "departure",
-    "flight_number": "B78790",
-    "temperature_c": 16.1,
-    "dewpoint_c": 14.0,
-    "visibility_km": 8.77,
-    "dewpoint_spread_c": 2.1,
-    "relative_humidity_pct": 87.0,
-    "wind_speed_ms": 1.12,
-    "cloud_cover_low_pct": 10.2,
-    "lead_seconds": 23834.344277,
-    "forecast_only_score": 0.1428,
-    "risk_score": 0.1428
-   }
-  ],
-  "skipped": [
-   {
     "time": "08:20",
     "direction": "arrival",
     "flight_number": "B78781",
-    "reason": "past"
+    "temperature_c": 10.1,
+    "dewpoint_c": 4.2,
+    "visibility_km": 24.33,
+    "dewpoint_spread_c": 5.9,
+    "relative_humidity_pct": 66.7,
+    "wind_speed_ms": 12.83,
+    "cloud_cover_low_pct": 1.7,
+    "lead_seconds": 6218.170187,
+    "forecast_only_score": 0.0026,
+    "risk_score": 0.0022
    },
    {
     "time": "08:55",
     "direction": "departure",
     "flight_number": "B78782",
-    "reason": "past"
+    "temperature_c": 9.8,
+    "dewpoint_c": 3.9,
+    "visibility_km": 24.32,
+    "dewpoint_spread_c": 5.9,
+    "relative_humidity_pct": 66.1,
+    "wind_speed_ms": 13.17,
+    "cloud_cover_low_pct": 1.1,
+    "lead_seconds": 8318.170187,
+    "forecast_only_score": 0.0017,
+    "risk_score": 0.0015
+   },
+   {
+    "time": "16:15",
+    "direction": "arrival",
+    "flight_number": "B78789",
+    "temperature_c": 10.2,
+    "dewpoint_c": 2.9,
+    "visibility_km": 26.4,
+    "dewpoint_spread_c": 7.25,
+    "relative_humidity_pct": 61.2,
+    "wind_speed_ms": 9.78,
+    "cloud_cover_low_pct": 0.0,
+    "lead_seconds": 34718.170187,
+    "forecast_only_score": 0.0,
+    "risk_score": 0.0
+   },
+   {
+    "time": "16:45",
+    "direction": "departure",
+    "flight_number": "B78790",
+    "temperature_c": 10.2,
+    "dewpoint_c": 3.1,
+    "visibility_km": 26.4,
+    "dewpoint_spread_c": 7.15,
+    "relative_humidity_pct": 61.8,
+    "wind_speed_ms": 9.8,
+    "cloud_cover_low_pct": 0.0,
+    "lead_seconds": 36518.170187,
+    "forecast_only_score": 0.0,
+    "risk_score": 0.0
    }
   ],
+  "skipped": [],
   "schedule": [
    {
     "time": "08:20",
     "flight_number": "B78781",
     "direction": "arrival",
-    "status": "已到",
-    "status_code": "arrived"
+    "status": "準時",
+    "status_code": "on_time"
    },
    {
     "time": "08:55",
